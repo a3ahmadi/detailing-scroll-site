@@ -1,38 +1,57 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="fa" dir="rtl">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>کاور بدنه | آوان دیتیلینگ</title>
+<title>آوان | استودیوی شخصی‌سازی CLS 53</title>
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="garage.css">
+<link rel="stylesheet" href="studio.css">
 <main>
 <section>
-<div class="scene">
-<img id="base" src="assets/black.webp" fetchpriority="high" alt="قاب پیشنهادی مرسدس بنز CLS 53 مشکی براق در استودیوی دیتیلینگ">
-<canvas hidden width="1672" height="941"></canvas>
-<video muted playsinline preload="none"></video>
-<button class="pin open" aria-label="کاور بدنه"><i>+</i><span>کاور بدنه</span></button>
+<div id="stage">
+<div id="car">
+<img id="base" src="assets/black.webp" alt="مرسدس CLS 53 در گاراژ آوان" fetchpriority="high">
+<canvas width="1672" height="941"></canvas>
+<div id="beam"></div>
+<div id="reflection"></div>
+<button class="pin end" data-panel="0">کاور بدنه <i>+</i></button>
+<button class="pin end" data-panel="1">شیشه دودی <i>+</i></button>
+<button class="pin end" data-panel="2">سرامیک <i>+</i></button>
+<button class="pin end" data-panel="3">صداگیری <i>+</i></button>
+</div>
 </div>
 <header>
-<div class="brand"><svg viewBox="0 0 58 34" width="49" fill="currentColor"><path d="M0 33 21 1h10L10 33zm16 0L37 1l21 32H46l-9-15-9 15z"/></svg>آوان <small>استودیو دیتیلینگ</small></div>
-<button id="full" aria-label="تمام‌صفحه" title="تمام‌صفحه"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button>
-</header>
-<div class="hero">
-<div class="model" dir="ltr">Mercedes-AMG CLS 53 <b>C257</b></div>
-<h1>کاور بدنه</h1>
-<button class="cta open">شخصی‌سازی کاور <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 12H3m7-7-7 7 7 7"/></svg></button>
+<div class="tools">
+<button class="reserve">گرفتن نوبت</button>
+<button class="summary" data-panel="4"><svg viewBox="0 0 24 24"><path d="M8 5H5v16h14V5h-3M9 3h6v4H9zM9 12h6m-6 4h4"/></svg>خلاصه خدمات <b>۰</b></button>
+<button id="store"><svg viewBox="0 0 24 24"><path d="M4 8h16l1 13H3zM8 10V6a4 4 0 018 0v4"/></svg>فروشگاه</button>
+<button disabled>انتخاب خودروی شما <small>به‌زودی</small></button>
 </div>
-<footer>
-<div class="palette"><div id="quick"></div><strong id="current" aria-live="polite"></strong></div>
-<div class="note">پیش‌نمایش موقت <span> / </span> تصویر تولیدشده</div>
-</footer>
+<div class="logo" dir="ltr">AVAN<span>DETAILING STUDIO</span></div>
+</header>
+<div id="intro">
+<div class="eyebrow" dir="ltr">MERCEDES-AMG</div>
+<h1 dir="ltr">CLS 53</h1>
+<p>استودیوی شخصی‌سازی خودرو</p>
+<button id="start">شروع شخصی‌سازی <svg viewBox="0 0 24 24"><path d="M21 12H3m8 8-8-8 8-8"/></svg></button>
+</div>
+<div class="end" id="views"><button aria-pressed="true">نمای جلو</button><button aria-pressed="false">نمای عقب</button></div>
+<div id="hint"><svg viewBox="0 0 24 32"><rect x="3" y="1" width="18" height="29" rx="9"/><path d="M12 7v6"/></svg>برای ورود به گاراژ اسکرول کنید</div>
+<div id="progress" dir="ltr">01 <span></span> 02</div>
+<nav class="end">
+<button data-panel="0"><svg viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5zM2 12l10 5 10-5M2 16l10 5 10-5"/></svg>کاور بدنه</button>
+<button data-panel="1"><svg viewBox="0 0 24 24"><path d="M3 19V9l9-5h9v15zM7 14l5-5m0 6 5-5"/></svg>شیشه دودی</button>
+<button data-panel="2"><svg viewBox="0 0 24 24"><path d="M12 2Q5 11 5 15a7 7 0 0 0 14 0Q19 11 12 2ZM9 15q0 3 3 3"/></svg>سرامیک</button>
+<button data-panel="3"><svg viewBox="0 0 24 24"><path d="M3 10v4m4-8v12m5-16v20m5-15v10m4-7v4"/></svg>صداگیری</button>
+</nav>
+<aside hidden>
+<div class="row"><h2></h2><button id="close" aria-label="بستن">×</button></div>
+<input type="search" placeholder="نام، رنگ، جنس یا کد کاور" aria-label="جست‌وجوی کاور">
+<div id="items"></div>
+<div class="bottom"><button hidden class="reserve">گرفتن نوبت</button><button id="done">تأیید و بازگشت</button></div>
+</aside>
 </section>
 </main>
-<dialog aria-labelledby="heading">
-<div class="row"><h2 id="heading">کاور بدنه</h2><button id="close" aria-label="بستن">×</button></div>
-<input type="search" placeholder="جست‌وجوی نام، رنگ، پرداخت یا کد" aria-label="جست‌وجوی کاور">
-<div id="list"></div>
-<small>رنگ و پرداخت کاورها شبیه‌سازی شده‌اند.</small>
-</dialog>
-<script type="module" src="app.js"></script>
+<dialog aria-labelledby="modalName"><div class="row"><h2 id="modalName"></h2><button id="exit" aria-label="بستن">×</button></div><div id="content"></div></dialog>
+<script type="module" src="garage.js"></script>
 </html>
